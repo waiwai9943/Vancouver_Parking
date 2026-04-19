@@ -1,0 +1,6080 @@
+[
+  {
+    "lotId": 445,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1880,
+    "lotName": "RBC Place",
+    "address": {
+      "address1": "885 West Georgia Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6C 3E8",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 2,
+        "value": "On-site attendant",
+        "icon": "/Content/img/IMP/icon_attendant.png"
+      },
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2838869,
+      "lng": -123.1194975
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.00 for 30 mins $10.00 for 1 hour $20.00 for 2 hours"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Non Tenant RND 24HR w/ AC",
+      "value": "$315.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.12,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28415918585426,-123.11853828674326&heading=40.344854126946736&fov=90&pitch=-11.335200240123612&sensor=false&signature=SsXEeNNF3o_oc82XWNoq89-nZ9w=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 2228,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1777,
+    "lotName": "Royal Centre (KREC) Inc.",
+    "address": {
+      "address1": "1055 West Georgia Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 3P3",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 2,
+        "value": "On-site attendant",
+        "icon": "/Content/img/IMP/icon_attendant.png"
+      },
+      {
+        "id": 5,
+        "value": "Car Wash",
+        "icon": "/Content/img/IMP/icon_carwash.png"
+      },
+      {
+        "id": 6,
+        "value": "Valet Parking",
+        "icon": "/Content/img/IMP/icon_valet.png"
+      }
+    ],
+    "location": {
+      "lat": 49.28551,
+      "lng": -123.120649
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$9.50 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Motorcycle Parking",
+      "value": "$94.45"
+    },
+    "hasPromotions": false,
+    "distance": 0.15,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28564983578484,-123.12078431026782&heading=195.33425378394972&fov=90&pitch=1.4887064707682214&sensor=false&signature=7mdTHUFZTnn-AzVcyhOct7n2TSw=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 22,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 150,
+    "lotName": "1025 Robson Street",
+    "address": {
+      "address1": "1025 Robson Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 4A9",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2836283,
+      "lng": -123.1232903
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.50 per 30 mins"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random - P1 Gated",
+      "value": "$240.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.17,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28380346662805,-123.12466469276994&heading=134.61994165550385&fov=90&pitch=-15.86143956633903&sensor=false&signature=qKkpi-mTUsTZ04TJKmM9vbN---s=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 43,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 515,
+    "lotName": "1012 Robson Street",
+    "address": {
+      "address1": "1012 Robson Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 1A7",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2835311,
+      "lng": -123.1231926
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.00 first hr, $2.50 per 30 mins thereafter"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random 6am - 6pm Mon-fri",
+      "value": "$170.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.17,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.283745089238224,-123.12457339588208&heading=357.5079779533474&fov=90&pitch=-5.131504822787207&sensor=false&signature=J0lw1V9O6b8GjqJg1Cmr0Hfs77s=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 410,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1826,
+    "lotName": "Somerset - 1033 Haro Street",
+    "address": {
+      "address1": "1033 Haro Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 1C8",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2830933,
+      "lng": -123.1246136
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.50 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Reserved 24/7",
+      "value": "$180.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.28,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2831,-123.125&heading=0&pitch=0&fov=90&sensor=false&signature=FjQoTZcbUTGzfwQTXArfO0bj35A=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 39,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 493,
+    "lotName": "Robson Fashion Park",
+    "address": {
+      "address1": "1133 Robson Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 1B5",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2851577,
+      "lng": -123.1256487
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.75 per 30 mins"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking (7am-11pm)",
+      "value": "$185.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.35,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2852,-123.126&heading=0&pitch=0&fov=90&sensor=false&signature=xRIfROiQMGrxaFlaYPABw35ntes=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 95,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 696,
+    "lotName": "909 Burrard - Vancouver Tower",
+    "address": {
+      "address1": "909 Burrard Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6Z 2N2",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 2,
+        "value": "On-site attendant",
+        "icon": "/Content/img/IMP/icon_attendant.png"
+      }
+    ],
+    "location": {
+      "lat": 49.282754,
+      "lng": -123.125405
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.50 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random 6:30am-11:59pm 7 Days",
+      "value": "$170.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.35,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28286291363815,-123.1253572050761&heading=186.32248649662358&fov=90&pitch=-12.273908419949592&sensor=false&signature=TO_UlGrRcv9eH_EQlfG93dpYY4s=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 473,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1927,
+    "lotName": "1128 West Georgia",
+    "address": {
+      "address1": "1128 West Georgia Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 0A8",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      }
+    ],
+    "location": {
+      "lat": 49.286097,
+      "lng": -123.124974
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.50 per 30 minutes"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking",
+      "value": "$250.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.35,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2861,-123.125&heading=0&pitch=0&fov=90&sensor=false&signature=guuab7xRPnVfNexnD-IxQr9-fIo=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5120,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2301,
+    "lotName": "The Hudson",
+    "address": {
+      "address1": "610 Granville St",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6C 3T3",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2832711,
+      "lng": -123.1164543
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Reserved Parking",
+      "value": "$230.41"
+    },
+    "hasPromotions": false,
+    "distance": 0.35,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28308568170427,-123.11624351470154&heading=242.04696680298554&fov=90&pitch=0.06800969452842764&sensor=false&signature=Wse_de2IAWv5J0ja4MaptUlvM1Q=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 367,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1646,
+    "lotName": "Marshalls / Best Buy",
+    "address": {
+      "address1": "780 Granville Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6Z 1E4",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.281209,
+      "lng": -123.119067
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "6AM-6PM M-F: $3.50 -1/2h, $7.00 -1h, $9.50 -1.5h, $13.00 -2h"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Reserved Parking",
+      "value": "$450.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.36,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28122636589793,-123.1190700962392&heading=34.602807434607264&fov=90&pitch=-0.9724005702219074&sensor=false&signature=hrLAhN3ygX7tXWyzSTAcz0wOFxA=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 157,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 952,
+    "lotName": "840 Howe Street - Robson Court",
+    "address": {
+      "address1": "840 Howe Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6Z 2S9",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 2,
+        "value": "On-site attendant",
+        "icon": "/Content/img/IMP/icon_attendant.png"
+      }
+    ],
+    "location": {
+      "lat": 49.280798,
+      "lng": -123.1219
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$7.00 per hr + tax"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Non Ten Random Lot Hours",
+      "value": "$185.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.38,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2808,-123.122&heading=0&pitch=0&fov=90&sensor=false&signature=v_OWO3INZ96nXUU-WHmpqU3H3zY=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4972,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 372,
+    "lotName": "Vancouver Centre Parkade",
+    "address": {
+      "address1": "733 Seymour Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 4N7",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2816866,
+      "lng": -123.1176061
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.00 per 1/2 hr, $8.00 per hr (+tax)"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 0.38,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28109502002439,-123.11828137157023&heading=293.43261414176374&fov=90&pitch=1.453009732124471&sensor=false&signature=RnIAgg0fPHQdsS2Vlee7l9TStC4=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 1,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1,
+    "lotName": "Pender Place 750 West Pender",
+    "address": {
+      "address1": "750 West Pender Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6C 2T7",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      },
+      {
+        "id": 4,
+        "value": "Block Heater Plugin",
+        "icon": "/Content/img/IMP/icon_plug.png"
+      }
+    ],
+    "location": {
+      "lat": 49.284922,
+      "lng": -123.1158579
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.00 - For 30 Min $10.00 - For 1 Hr  $20.00 - For 2 Hrs"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "NonTenant Random 24/7",
+      "value": "$300.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.39,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.284945499376455,-123.1164342088886&heading=149.15800105650828&fov=90&pitch=-11.854757049026617&sensor=false&signature=ft_y4zqnTXhUWLg5v73TmeNJrXc=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 18,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 116,
+    "lotName": "Vancouver House",
+    "address": {
+      "address1": "777 Seymour Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 5J3",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 4,
+        "value": "Block Heater Plugin",
+        "icon": "/Content/img/IMP/icon_plug.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2810976727738,
+      "lng": -123.11834486560667
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.50 per 30mins (6am-8pm)"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking - Gated",
+      "value": "$240.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.4,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2811,-123.118&heading=0&pitch=0&fov=90&sensor=false&signature=NuAzPpgjwG6U3mcz3NCEsrOsNo8=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4034,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 118,
+    "lotName": "401 Burrard",
+    "address": {
+      "address1": "401 Burrard Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6C 3R2",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2871145,
+      "lng": -123.1178602
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$8.75 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Mon-Fri (6am-8pm)",
+      "value": "$280.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.4,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.286945280852294,-123.11805735033573&heading=338.7232356043552&fov=90&pitch=-0.1651858503395971&sensor=false&signature=Yc2OjxVLMOCAdCLUJPj2Ah5FTe8=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 3902,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 98,
+    "lotName": "The Exchange",
+    "address": {
+      "address1": "475 Howe Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6C 2X6",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.28560732586918,
+      "lng": -123.1158231584747
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$10.00 for 0-2hr, $16.00 2-4hr, $20.00 4-6hr, $30.00 6-16hr"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 0.41,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28563778945001,-123.11533294856059&heading=279.1207426534228&fov=90&pitch=0.4956082588584678&sensor=false&signature=0qJ7odhLRn9MGgek2QVIBrxkDzo=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 120,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 806,
+    "lotName": "1185 West Georgia",
+    "address": {
+      "address1": "1185 West Georgia Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 4E6",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.287524,
+      "lng": -123.124656
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Non Tenant Random",
+      "value": "$240.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.45,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28745697456806,-123.12465800512994&heading=128.54268138042787&fov=90&pitch=-1.6296469407792529&sensor=false&signature=G_xKdquq9rdl4nB5nPhsvrZ4640=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 35,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 374,
+    "lotName": "Robson Promenade",
+    "address": {
+      "address1": "1195 Robson Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 1B5",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2859451,
+      "lng": -123.1268598
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.75 per 30 min"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking 7AM-11PM",
+      "value": "$185.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.46,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2859,-123.127&heading=0&pitch=0&fov=90&sensor=false&signature=eXOWk8li2kKtkDjeibo76JK8r1E=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 513,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1977,
+    "lotName": "Coast Coal Harbour Hotel",
+    "address": {
+      "address1": "1180 West Hastings Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 4R5",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 6,
+        "value": "Valet Parking",
+        "icon": "/Content/img/IMP/icon_valet.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2884189,
+      "lng": -123.1221991
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Monthly Valet Mon-Fri 7am-11pm",
+      "value": "$250.00"
+    },
+    "promotions": [
+      "Pay for 2 months, get the 3rd month at half price!"
+    ],
+    "hasPromotions": true,
+    "distance": 0.48,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28853474020569,-123.12193126845304&heading=200.43869388279418&fov=90&pitch=-1.9295538812987587&sensor=false&signature=3OTIL8xEJNkfVNCB2UpFzVJ-kfA=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 282,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1357,
+    "lotName": "827 - 833 Bute Street",
+    "address": {
+      "address1": "827 - 833 Bute Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 3Y4",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2857852,
+      "lng": -123.1275338
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.50 first hr, $2.25 per 30 mins thereafter"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking",
+      "value": "$150.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.5,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2858,-123.128&heading=0&pitch=0&fov=90&sensor=false&signature=oPyc3Tyc88Wortrx3XSaqXNlxqg=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 2210,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1747,
+    "lotName": "901 Seymour Street",
+    "address": {
+      "address1": "901 Seymour Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 3M1",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2796724,
+      "lng": -123.1210241
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.50 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Reserved Parking",
+      "value": "$225.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.5,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27915584148022,-123.12121060829783&heading=327.10431584282554&fov=90&pitch=-1.0422084252182344&sensor=false&signature=i-NXD1VN-LBsVQIt5YU4tynEomw=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 2243,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2263,
+    "lotName": "L'Hermitage",
+    "address": {
+      "address1": "788 Richards Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 3A4",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2805121,
+      "lng": -123.1170287
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.50 per hour"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random 6AM-6PM",
+      "value": "$185.00"
+    },
+    "promotions": [
+      "One Month FREE!!"
+    ],
+    "hasPromotions": true,
+    "distance": 0.51,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.280857320666776,-123.11578796148828&heading=235.31783870884192&fov=90&pitch=-4.867987948266773&sensor=false&signature=jmwY7DPKrSomA_1OCqJ2fGv-zwU=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 100,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 723,
+    "lotName": "999 West Hastings",
+    "address": {
+      "address1": "999 West Hastings Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6C 2W2",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 2,
+        "value": "On-site attendant",
+        "icon": "/Content/img/IMP/icon_attendant.png"
+      },
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2873662,
+      "lng": -123.115722
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.50 (30min)"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 0.53,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.287546423216725,-123.11638772025105&heading=125.82488819767919&fov=90&pitch=-2.9669000428025925&sensor=false&signature=28Ubw7yUk6YHyqXk30qVKLFjoD0=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 313,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1428,
+    "lotName": "1288 Alberni - The Palisades",
+    "address": {
+      "address1": "1288 Alberni Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 4N5",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2871064,
+      "lng": -123.1268722
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.5 per hour"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Non-tenant Random 24hr.",
+      "value": "$235.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.53,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28723054588076,-123.12670798511321&heading=218.80041362815092&fov=90&pitch=-3.9178742719795707&sensor=false&signature=LcqFrBoIuc_u_UCiLeZ7Iee9qzg=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 435,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1868,
+    "lotName": "Robson and Richards Building",
+    "address": {
+      "address1": "480 Robson Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 1S1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2798881,
+      "lng": -123.1177346
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Reserved 24 hrs M - F",
+      "value": "$170.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.54,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.279921767552246,-123.11820357032693&heading=252.03771489333883&fov=90&pitch=-7.390801138329877&sensor=false&signature=rv9vPDeFiNFHfk4bDpet-L0mo0g=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5272,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2333,
+    "lotName": "978 Granville Street",
+    "address": {
+      "address1": "978 Granville Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6Z 1L2",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2793609,
+      "lng": -123.1224451
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Reserved Parking",
+      "value": "$255.00"
+    },
+    "promotions": [
+      "Save $75 Every Month for 6 Months"
+    ],
+    "hasPromotions": true,
+    "distance": 0.55,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.278952502861834,-123.12250783550132&heading=47.08620937387885&fov=90&pitch=-6.303703895604556&sensor=false&signature=FJatiaaKfPcqNtTa567PnZ6v7Dc=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 314,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1429,
+    "lotName": "Residences on Georgia",
+    "address": {
+      "address1": "1200-1288 West Georgia Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 4R2",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2877632,
+      "lng": -123.1266414
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.00 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "New Random Parking",
+      "value": "$175.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.56,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2878,-123.127&heading=0&pitch=0&fov=90&sensor=false&signature=TLM9ilfkqliRlJojO3bWsj1mhZ4=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 241,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1210,
+    "lotName": "Terminal City Club",
+    "address": {
+      "address1": "837 West Hastings Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6C 1B6",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 2,
+        "value": "On-site attendant",
+        "icon": "/Content/img/IMP/icon_attendant.png"
+      },
+      {
+        "id": 4,
+        "value": "Block Heater Plugin",
+        "icon": "/Content/img/IMP/icon_plug.png"
+      }
+    ],
+    "location": {
+      "lat": 49.28676871307907,
+      "lng": -123.1142614239426
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.00 for 30 mins $10.00 for 1 hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Non-Member Random 24 hrs",
+      "value": "$309.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.57,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2868177135496,-123.11415949420172&heading=232.52306520296088&fov=90&pitch=-1.9677196654254914&sensor=false&signature=0oAyZJdLIyP0VSGz2Yf3Hi_105M=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 94,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 695,
+    "lotName": "Waterfront Centre",
+    "address": {
+      "address1": "200 Burrard Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6C 3L6",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 2,
+        "value": "On-site attendant",
+        "icon": "/Content/img/IMP/icon_attendant.png"
+      },
+      {
+        "id": 5,
+        "value": "Car Wash",
+        "icon": "/Content/img/IMP/icon_carwash.png"
+      },
+      {
+        "id": 6,
+        "value": "Valet Parking",
+        "icon": "/Content/img/IMP/icon_valet.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2877425,
+      "lng": -123.1152815
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.55 per 30 min, $11.05  per hr; $22.10-2 hours; inc Translink Tax and GST"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Non Tenants Random - 24 hrs",
+      "value": "$296.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.58,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28793277094977,-123.11581546445609&heading=123.3776758124295&fov=90&pitch=1.5190488017262282&sensor=false&signature=rGBkryfDXocWE25peacTpOeH19c=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 484,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1940,
+    "lotName": "Vancouver Convention Centre W",
+    "address": {
+      "address1": "1055 Canada Place",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6C 3C1",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.28840996135859,
+      "lng": -123.1160888374344
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$15.00 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Public RSVD 6am-6pm M-F Only",
+      "value": "$500.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.59,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28831319617566,-123.1161005438754&heading=350.56941241547605&fov=90&pitch=1.045848040453933&sensor=false&signature=1lpWp4hD4pYvCji8OZHb_7WALLQ=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5116,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2299,
+    "lotName": "1045 Howe Street",
+    "address": {
+      "address1": "1045 Howe St",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6Z 2A9",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2795768,
+      "lng": -123.1251119
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Gated Reserved Monthly",
+      "value": "$210.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.59,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.279493591070995,-123.12460818344059&heading=287.7307970133029&fov=90&pitch=1.415561079068027&sensor=false&signature=CiLNJo6JLHa04TUMAa_dHS31Vlw=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 536,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2212,
+    "lotName": "Atelier Building 825 Homer",
+    "address": {
+      "address1": "825 Homer Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 0H3",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2793258,
+      "lng": -123.1175191
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.00 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "RND 6:30am-11pm Only",
+      "value": "$200.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.6,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2792338287504,-123.11830083421233&heading=82.01587249753064&fov=90&pitch=-3.2262597378183955&sensor=false&signature=gD3v0OI9hjeeRbTsopxDB1yot3Q=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5315,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2347,
+    "lotName": "Lord Roberts School Annex",
+    "address": {
+      "address1": "1150 Nelson St",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 1J2",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2831646,
+      "lng": -123.1294418
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.75 Hourly Rate 5pm-7am Weekday and all day weekends/holidays"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 0.62,
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 49,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 527,
+    "lotName": "Station Tunnel",
+    "address": {
+      "address1": "601 West Cordova Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 1G1",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.286085111536735,
+      "lng": -123.11296364127804
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Motorcycle Reserved 24hrs",
+      "value": "$93.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.63,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28604281610647,-123.11284825962332&heading=272.8135565056513&fov=90&pitch=-2.3493567365237737&sensor=false&signature=HrjSTVQ4FcLqd3Ysf_X4ybEk_fI=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 262,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1282,
+    "lotName": "Waterfront Tunnel Extension",
+    "address": {
+      "address1": "601 West Cordova Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 1G1",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.28600113268043,
+      "lng": -123.11288853942563
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Motorcycle Parking 24/7",
+      "value": "$120.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.63,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28601163749308,-123.1127899922351&heading=289.5511611157266&fov=90&pitch=1.1765561125909159&sensor=false&signature=SOQFAv59ZdfgvFJgqVMj08TQ3Lc=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 382,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1686,
+    "lotName": "333 Seymour",
+    "address": {
+      "address1": "333 Seymour Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 5A6",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2850856,
+      "lng": -123.1123477
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Tenant-new Parkers",
+      "value": "$275.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.64,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2851,-123.112&heading=0&pitch=0&fov=90&sensor=false&signature=IgUi5bhixVzthqC8MB9qDifK1I4=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 48,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 525,
+    "lotName": "Granville Square and PWC Place",
+    "address": {
+      "address1": "200 Granville Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6C 1S4",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      }
+    ],
+    "location": {
+      "lat": 49.28611,
+      "lng": -123.11262499999998
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.55 - 30 min; $11.05 hour; $22.10 - 2 hours; incl Translink and GST Tax"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "BCCNP Random",
+      "value": "$284.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.65,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28591146346257,-123.11264212784943&heading=38.41646900852612&fov=90&pitch=-3.0123358746587314&sensor=false&signature=c-WKcINtXkyi0sGNBCSaTxgq8ho=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4242,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 201,
+    "lotName": "St. Paul's Comox & Thurlow",
+    "address": {
+      "address1": "1081 Burrard Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6Z 1Y6",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.28155845414361,
+      "lng": -123.12905035595884
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.75 per 30 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 0.65,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.281653741793455,-123.12891444459692&heading=217.32357890394348&fov=90&pitch=-0.7486642726525474&sensor=false&signature=TY55deYscYYJi7BZa4Lwfbapq9c=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4241,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 199,
+    "lotName": "St. Paul's Hospital Parkade",
+    "address": {
+      "address1": "1081 Burrard Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6Z 1Y6",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      }
+    ],
+    "location": {
+      "lat": 49.27997668313248,
+      "lng": -123.12832615952453
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.00 per 30 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 0.7,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27979371694508,-123.12808254600498&heading=327.518591958655&fov=90&pitch=6.729469485038749&sensor=false&signature=H3zg9qvcQwIw9jm7Bra_paY1rZM=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 50,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 531,
+    "lotName": "Station East",
+    "address": {
+      "address1": "555 West Cordova Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 1E1",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2850513,
+      "lng": -123.111414
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.55 per 30min, $11.05 per Hour; $22.10 per - 2 hours"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 0.71,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28499470469318,-123.11147485401739&heading=64.36170410671369&fov=90&pitch=1.2533031989323433&sensor=false&signature=6jeOTeZ6RdQfYKjayVT4OM0WvG4=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 69,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 622,
+    "lotName": "Helmcken and Granville",
+    "address": {
+      "address1": "733 Helmcken Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6Z 2T2",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 6,
+        "value": "Valet Parking",
+        "icon": "/Content/img/IMP/icon_valet.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2782129,
+      "lng": -123.1245856
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.00 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Reserved 24hrs",
+      "value": "$404.25"
+    },
+    "hasPromotions": false,
+    "distance": 0.71,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.278555151311444,-123.12518913209819&heading=68.22196383456539&fov=90&pitch=-10.369374584357232&sensor=false&signature=2a3GzP2X_7HMW11Qmcl7LS5EqEI=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 121,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 808,
+    "lotName": "Holiday Inn & Suites",
+    "address": {
+      "address1": "1110 Howe Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6Z 1R2",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 4,
+        "value": "Block Heater Plugin",
+        "icon": "/Content/img/IMP/icon_plug.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2784583,
+      "lng": -123.1256997
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$7.00 first hr, $3.50 per 30 mins thereafter"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking",
+      "value": "$165.00"
+    },
+    "promotions": [
+      "Sign up for 3 months, get 50% discount 4th month"
+    ],
+    "hasPromotions": true,
+    "distance": 0.72,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27855364642168,-123.12703601530117&heading=275.296012746964&fov=90&pitch=-11.675518766942886&sensor=false&signature=GEyjtZlmhYs3SP74bx-4QNmAaIg=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 160,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 971,
+    "lotName": "Rosedale on Robson Suite Hotel",
+    "address": {
+      "address1": "838 Hamilton Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 5W4",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2783745,
+      "lng": -123.116237
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.00 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Motorcycle (Non Vehicle Stall)",
+      "value": "$85.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.74,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27818809310149,-123.116962822897&heading=132.12598245583823&fov=90&pitch=-11.076279532941655&sensor=false&signature=fjAMo_HYQRk6dOXizOOiPlswRT8=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4370,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 256,
+    "lotName": "Addition",
+    "address": {
+      "address1": "1133 Hornby Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6Z 1W1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.27915139843428,
+      "lng": -123.12772058650819
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random 24hrs",
+      "value": "$185.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.74,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27923830183336,-123.12789646945481&heading=181.86307270120795&fov=90&pitch=-8.242359497578306&sensor=false&signature=HByOpXOxWKHyKP5l1FqnnCSQ8XE=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 74,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 641,
+    "lotName": "1100 Granville Street",
+    "address": {
+      "address1": "1100 GRANVILLE",
+      "address2": "",
+      "city": "VANCOUVER",
+      "provState": "BC",
+      "postalCode": "V6Z 2B6",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      },
+      {
+        "id": 5,
+        "value": "Car Wash",
+        "icon": "/Content/img/IMP/icon_carwash.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2778213,
+      "lng": -123.1246019
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$15 - 6 hours, $24 - 6AM -6PM   $30 6PM -6AM"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Non reserved",
+      "value": "$200.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.75,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27784276190324,-123.12416593069737&heading=247.0094335972346&fov=90&pitch=2.1676409833816592&sensor=false&signature=7E-qT9DZ9kVaxC1kp6d1auNuTE4=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 2177,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1292,
+    "lotName": "Waterfront Road",
+    "address": {
+      "address1": "200 Waterfront Road",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6C 1S4",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.28690261414839,
+      "lng": -123.11170203502655
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.00 per hour"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random 24 hrs Covered Area",
+      "value": "$215.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.75,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2869,-123.112&heading=0&pitch=0&fov=90&sensor=false&signature=K6vRJJEc6lWgIs-uqlyAlcC9vRs=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 21,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 143,
+    "lotName": "Harbour Centre - 450 W Cordova",
+    "address": {
+      "address1": "450 West Cordova Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 4K2",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 2,
+        "value": "On-site attendant",
+        "icon": "/Content/img/IMP/icon_attendant.png"
+      },
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      },
+      {
+        "id": 4,
+        "value": "Block Heater Plugin",
+        "icon": "/Content/img/IMP/icon_plug.png"
+      },
+      {
+        "id": 5,
+        "value": "Car Wash",
+        "icon": "/Content/img/IMP/icon_carwash.png"
+      }
+    ],
+    "location": {
+      "lat": 49.284205,
+      "lng": -123.110465
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$6.00 per hr (M-F), $3.00 per hr (Weekend)"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Free Random Parking",
+      "value": "$0.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.77,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28425164723459,-123.11030319637656&heading=226.78523387444682&fov=90&pitch=-12.874700705639214&sensor=false&signature=pRO4xgsNI4Z_kjrAamkp2nZ5wGg=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 3008,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1779,
+    "lotName": "London Place",
+    "address": {
+      "address1": "1177 Hornby Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6Z2E9",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2786545,
+      "lng": -123.1278098
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.00 per hr"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 0.79,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.278739,-123.12865&heading=807.6261338289963&fov=90&pitch=3.225650557620808&sensor=false&signature=YLtv98WWDfB9l4ULUEP42DMV5qg=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 3164,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1920,
+    "lotName": "815 Cambie Street",
+    "address": {
+      "address1": "815 Cambie Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B2P4",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2781041,
+      "lng": -123.1154609
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Regular Reserved 24/7",
+      "value": "$180.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.79,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.278526,-123.11544200000003&heading=203.72278810408915&fov=90&pitch=-0.12007434944237616&sensor=false&signature=zI4ll3oEwLjdg0DTdLbYKb9pfr4=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 2224,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1764,
+    "lotName": "Richards Living",
+    "address": {
+      "address1": "1088 Richards Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 3E1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2770528,
+      "lng": -123.1224316
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Reserved 24/7 ",
+      "value": "$175.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.8,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27675860096062,-123.12198774650058&heading=93.10769287933367&fov=90&pitch=-13.483184218104967&sensor=false&signature=A9ZN9Y53yNPe0IKSXQkpszVVYVs=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 209,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1150,
+    "lotName": "VCC - Downtown Campus",
+    "address": {
+      "address1": "250 West Pender Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 1S9",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2817079,
+      "lng": -123.1106886
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "evening/weekend",
+      "value": "5.00 per hr for public parking"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 0.81,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.281108665321874,-123.11064673331722&heading=306.65415196977915&fov=90&pitch=-2.2997181904732997&sensor=false&signature=OaqRYoMkYP7FLsiRcGH6U_-ZVWw=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 355,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1626,
+    "lotName": "1033 Davie Street",
+    "address": {
+      "address1": "1033 Davie Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 1M7",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2798556,
+      "lng": -123.1299705
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.56 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random - Mon-Fri 7am-6pm",
+      "value": "$185.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.81,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27985760547984,-123.12932079243195&heading=266.3065909837811&fov=90&pitch=-17.96758362946825&sensor=false&signature=xRKipZozQrt8RtRBuxZ-fXcXEeY=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 489,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1945,
+    "lotName": "Cambie Street & Robson Street",
+    "address": {
+      "address1": "815 Cambie Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 2P4",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2780112,
+      "lng": -123.1152823
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$1.50 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking 7am-6pm",
+      "value": "$170.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.81,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.278,-123.115&heading=0&pitch=0&fov=90&sensor=false&signature=Fge07cGLPO2ZFQ2LmH4dzx_0ITk=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 23,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 192,
+    "lotName": "1125 Davie Street",
+    "address": {
+      "address1": "1125 DAVIE ST.",
+      "address2": "",
+      "city": "VANCOUVER",
+      "provState": "BC",
+      "postalCode": "V6E 1N2",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2810071,
+      "lng": -123.1314824
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.74 per 30 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 0.83,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2809,-123.132&heading=0&pitch=0&fov=90&sensor=false&signature=sQf0YFH7HugxQkFVHZ6kxAcSw_Y=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 63,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 586,
+    "lotName": "The Georgian Court Hotel",
+    "address": {
+      "address1": "773 Beatty Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 2M4",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2781604,
+      "lng": -123.113526
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "event",
+      "value": "$15.00 - $50.00 (event dependant)"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 0.87,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2785815614158,-123.11349367089386&heading=183.37433633994291&fov=90&pitch=-8.184402933527053&sensor=false&signature=zBXf_srRuSi2RzG6bTOMAHYfBO0=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 2199,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1733,
+    "lotName": "Residence Inn Downtown Van",
+    "address": {
+      "address1": "1234 Hornby Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6Z 1W2",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      }
+    ],
+    "location": {
+      "lat": 49.277776,
+      "lng": -123.128285
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.20 For 30 min, $10.40\u00a0 1 hour, $20.80 2 hour"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking Gated",
+      "value": "$360.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.89,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27756817484208,-123.1285321428709&heading=340.2542095983812&fov=90&pitch=-24.58805572738288&sensor=false&signature=bnQrAigxDo8YmA02sDsuJXoR2rI=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 3190,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1790,
+    "lotName": "Sandman on Davie",
+    "address": {
+      "address1": "1160 Davie Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 1N1",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2810948,
+      "lng": -123.1325369
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.00 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Gated",
+      "value": "$135.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.9,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.280718,-123.13280199999997&heading=717.9607063197027&fov=90&pitch=6.905947955390328&sensor=false&signature=kBkLizII_VJErM-P1ZPoAkhNsUc=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 347,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1610,
+    "lotName": "858 Beatty - Pivotal Building",
+    "address": {
+      "address1": "858 Beatty Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 1C1",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.27668,
+      "lng": -123.115323
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.00 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Ungated New Random 6am-6pm",
+      "value": "$250.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.94,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27673555927139,-123.11523260253011&heading=157.60027171003668&fov=90&pitch=-1.2785221082448714&sensor=false&signature=roNTI4FUBmUoroZi2IRKFv0Pkps=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 2189,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1720,
+    "lotName": "601 Waterfront Road West",
+    "address": {
+      "address1": "601 Waterfront Road, West",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B1G1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2858122,
+      "lng": -123.1080257
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random 24/7",
+      "value": "$150.00"
+    },
+    "hasPromotions": false,
+    "distance": 0.97,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28577112148835,-123.10782014881089&heading=24.771863868023054&fov=90&pitch=-11.978990543523352&sensor=false&signature=jYky7Q1oSMHI4A3wcNOard6Mo0Y=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 2223,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1763,
+    "lotName": "Stadium - Lot 1763",
+    "address": {
+      "address1": "603 Expo Boulevard",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 2M1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.279236060692,
+      "lng": -123.10943992670593
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.00 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Non-Event Parking",
+      "value": "$105.00"
+    },
+    "hasPromotions": false,
+    "distance": 1.01,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27871210982708,-123.10855287858101&heading=294.1733731682971&fov=90&pitch=-2.976292403569829&sensor=false&signature=6TEaucqMZpGXAVVAzfzifGv1TRU=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 447,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1888,
+    "lotName": "Costco - Downtown",
+    "address": {
+      "address1": "605 Expo Boulevard",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 1V4",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 2,
+        "value": "On-site attendant",
+        "icon": "/Content/img/IMP/icon_attendant.png"
+      }
+    ],
+    "location": {
+      "lat": 49.277983,
+      "lng": -123.110572
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.00 per 2 hrs"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 1.03,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27786562626338,-123.1105465157841&heading=347.69950577200075&fov=90&pitch=-6.780588606313202&sensor=false&signature=A7kPMU3-yushD8EIeempfh4YlWE=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 500,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1960,
+    "lotName": "189 Keefer Place - The Espana",
+    "address": {
+      "address1": "189 Keefer Place",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 0J1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.279937,
+      "lng": -123.1085729
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.30 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random 7am-6pm Mon-Fri",
+      "value": "$150.00"
+    },
+    "hasPromotions": false,
+    "distance": 1.03,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27978733567755,-123.10804637716103&heading=166.60392355966258&fov=90&pitch=-0.19128993274270556&sensor=false&signature=fBu47a_MwOzlJ-RladSlmX0fXJY=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 155,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 946,
+    "lotName": "Paris Square",
+    "address": {
+      "address1": "505 Abbott Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 6C1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2811015,
+      "lng": -123.1075791
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.00 first hr, $3.45 for 2 hrs, $6.33 for 3 hrs"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "RSVD Motorcycle 7am-6pm",
+      "value": "$80.00"
+    },
+    "hasPromotions": false,
+    "distance": 1.04,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28127572148495,-123.10749863767921&heading=88.11967643342234&fov=90&pitch=-5.150934918044044&sensor=false&signature=2KoPsQevvqaKU4LaRLft0zhp4ZU=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 273,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1338,
+    "lotName": "International Village Mall",
+    "address": {
+      "address1": "88 West Pender Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 1R6",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2804064,
+      "lng": -123.1069714
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.60 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Motorcycle 10am-9pm",
+      "value": "$70.00"
+    },
+    "hasPromotions": false,
+    "distance": 1.11,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28089738258206,-123.10635880393683&heading=336.92127924593404&fov=90&pitch=-14.089899346297912&sensor=false&signature=afVjDq--O4qzdI55BnukhvKIDSU=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 449,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1891,
+    "lotName": "1688 Robson - Robson Palais",
+    "address": {
+      "address1": "1688 Robson Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6G 1C7",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2897623,
+      "lng": -123.1337155
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Motorcycle-Non Vehicle Stall",
+      "value": "$70.00"
+    },
+    "hasPromotions": false,
+    "distance": 1.11,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2898,-123.134&heading=0&pitch=0&fov=90&sensor=false&signature=hTHatwRE1HAM40VJzFRqLYo6k6U=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 269,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1301,
+    "lotName": "Aquarius Parkade",
+    "address": {
+      "address1": "189 Davie Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6Z 2X9",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 4,
+        "value": "Block Heater Plugin",
+        "icon": "/Content/img/IMP/icon_plug.png"
+      }
+    ],
+    "location": {
+      "lat": 49.273814,
+      "lng": -123.120756
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.50/1 hour;  $5.75/2 hours;  $9.00/3 hours;  $12.00/4 hours"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Non-tenant Rand.7am-12mid",
+      "value": "$150.00"
+    },
+    "hasPromotions": false,
+    "distance": 1.16,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27356619953677,-123.12073233112174&heading=209.238056399888&fov=90&pitch=-2.9258672487655133&sensor=false&signature=7K1VcPJeJxZkZGdF9fy7ndGS_vg=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 442,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1875,
+    "lotName": "688 Abbott - The Firenze",
+    "address": {
+      "address1": "688 Abbott Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 0B9",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2788656,
+      "lng": -123.107273
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.74 per hr"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 1.17,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2789949536646,-123.10910382457554&heading=331.22479104400105&fov=90&pitch=-1.9055648720720058&sensor=false&signature=S4nGYLmLw4Kfd9eR3IDg_3JI6_0=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 58,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 563,
+    "lotName": "Plaza of Nations Entrance",
+    "address": {
+      "address1": "770 Pacific Boulevard",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 5E7",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.275634,
+      "lng": -123.111251
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$1.25 / 15 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 1.19,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27555245782112,-123.11140458596451&heading=100.45866959706605&fov=90&pitch=-2.112120856087458&sensor=false&signature=4cmQBDUtGc0pQAP9paUQD9w8DdU=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 40,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 499,
+    "lotName": "Plaza of Nations Marina",
+    "address": {
+      "address1": "750 Pacific Boulevard",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 5E7",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 4,
+        "value": "Block Heater Plugin",
+        "icon": "/Content/img/IMP/icon_plug.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2762009791185,
+      "lng": -123.1100526091231
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "event",
+      "value": "$30 flat (event dependent)"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Marina Reserved 24/7",
+      "value": "$300.00"
+    },
+    "hasPromotions": false,
+    "distance": 1.2,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.276284670127254,-123.11007052686473&heading=357.79284329766364&fov=90&pitch=-11.902347762340526&sensor=false&signature=pP7p2unSYrRAtEl6gN-pjo9GVe8=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 233,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1188,
+    "lotName": "Plaza of Nations",
+    "address": {
+      "address1": "770 Pacific Boulevard",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6B 5E7",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.275239,
+      "lng": -123.11186
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.25 / hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Mon-Fri 6am-6pm",
+      "value": "$150.00"
+    },
+    "hasPromotions": false,
+    "distance": 1.2,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2752,-123.112&heading=0&pitch=0&fov=90&sensor=false&signature=jCJz35P96JREL_34XNTu30mtd_g=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5313,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2345,
+    "lotName": "King Geroge Secondary School",
+    "address": {
+      "address1": "1755 Barclay St",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6G 1K6",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2893883,
+      "lng": -123.135813
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.75 Hourly Rate 5pm-7am Weekday and all day weekends/holidays"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 1.21,
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 254,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1260,
+    "lotName": "136 Davie - Peninsula Parkade",
+    "address": {
+      "address1": "110 , 136 Davie Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6Z 2V4",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2731091,
+      "lng": -123.1202837
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.00 for 1st hr; $5.25 for 2 hrs; $8.25 for 3 hrs; $11.25 for 4 hrs"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking 7am-11pm",
+      "value": "$145.00"
+    },
+    "hasPromotions": false,
+    "distance": 1.24,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2731,-123.12&heading=0&pitch=0&fov=90&sensor=false&signature=NsR684HKYTjbLJV9CUm6gffrir0=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5314,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2346,
+    "lotName": "Lord Roberts Elementary School",
+    "address": {
+      "address1": "1100 Bidwell St",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6G 2K4",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2870349,
+      "lng": -123.1382577
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.75 Hourly Rate 5pm-7am Weekday and all day weekends/holidays"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 1.28,
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4803,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 352,
+    "lotName": "679-689 Denman",
+    "address": {
+      "address1": "679 - 689 Denman Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6G 2L4",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.29246440534883,
+      "lng": -123.13434035767212
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.50 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random (Lot Hours) - P2 Level",
+      "value": "$155.00"
+    },
+    "hasPromotions": false,
+    "distance": 1.33,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.29239132300774,-123.13472092335707&heading=51.998141014851505&fov=90&pitch=3.6415725123112708&sensor=false&signature=gdM16e_UK0yxT81nnKJ4V-PUwVU=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5213,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1216,
+    "lotName": "Main Street Overpass",
+    "address": {
+      "address1": "101 E Waterfront Road",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6A 4K3",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2851179,
+      "lng": -123.1028303
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.25 per hr"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 1.33,
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 3560,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2233,
+    "lotName": "1001 - 1015 Denman",
+    "address": {
+      "address1": "1001 - 1015 Denman Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6G 2M4",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.28921772394831,
+      "lng": -123.13928415640629
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Reserved Gated Special",
+      "value": "$150.00"
+    },
+    "hasPromotions": false,
+    "distance": 1.43,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28922447444432,-123.1395000828189&heading=39.91143720433546&fov=90&pitch=-7.3581341699197935&sensor=false&signature=Lpub2l2F-i_5UPj5oDTe5K3Ye0E=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 42,
+    "lotName": "205 Main & Powell-No.5 Orange",
+    "address": {
+      "address1": "205 MAIN ST.",
+      "address2": "",
+      "city": "VANCOUVER",
+      "provState": "BC",
+      "postalCode": "V6A 2S7",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2830779,
+      "lng": -123.0998451
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$6.77 per hr plus taxes"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 1.55,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2831,-123.1&heading=0&pitch=0&fov=90&sensor=false&signature=NJsQbioL9QTLfaKLu-P-s4U02fs=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5136,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 670,
+    "lotName": "GRANVILLE ISLAND",
+    "address": {
+      "address1": "1661 Duranleau St",
+      "address2": "",
+      "city": "VANCOUVER",
+      "provState": "BC",
+      "postalCode": "V6H 3S3",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2720105,
+      "lng": -123.135816
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "Weekday Summer (May1-Sept30) 9am-11am $1 11am-6pm $3 6pm-10pm $1"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 1.73,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26997690536539,-123.13706920883432&heading=46.92974305919233&fov=90&pitch=3.154974436627711&sensor=false&signature=-pV2m9ni2nmGI6gXCLUrKCWnsQ8=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5291,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2354,
+    "lotName": "901 Main Street",
+    "address": {
+      "address1": "901 Main Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6A 2V8",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2766847,
+      "lng": -123.1002935
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$1.50 per hour"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 1.73,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27744526290148,-123.09994948374786&heading=220.08484966976246&fov=90&pitch=-6.365202715512083&sensor=false&signature=_7g_1jAFXwGErHOGb9rr6EB7F1Y=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 68,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 610,
+    "lotName": "1455 Quebec - Science World",
+    "address": {
+      "address1": "1455 Quebec Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6A 3Z7",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.273181,
+      "lng": -123.102837
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.50 for 1 hour, $9.00 for 2 hours, $13.65 for 4 hours"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Rnd 6am-6pm M-F Stall 1-122",
+      "value": "$120.00"
+    },
+    "hasPromotions": false,
+    "distance": 1.81,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27202320556118,-123.10199563492839&heading=339.93065121398934&fov=90&pitch=-2.311932313263654&sensor=false&signature=2VW50eJbPXLlkgUZ3BtPsBH94Go=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 200,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1101,
+    "lotName": "City Gate Tower 2",
+    "address": {
+      "address1": "1159 Main Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6A 4B6",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2743151,
+      "lng": -123.1004611
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.00 per hr (until 6pm)"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Public Random",
+      "value": "$100.00"
+    },
+    "hasPromotions": false,
+    "distance": 1.86,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2743,-123.1&heading=0&pitch=0&fov=90&sensor=false&signature=Qj77fp3JWcE-z_ePxe4KCr3brJg=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 192,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1086,
+    "lotName": "183 Terminal - Station Place",
+    "address": {
+      "address1": "183 Terminal Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6A 4G2",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2732933,
+      "lng": -123.1012192
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.50 per hr"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 1.89,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2731,-123.102&heading=0&pitch=0&fov=90&sensor=false&signature=teXyb3XRGeHgphbztc9QbWyjq0w=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 3550,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2235,
+    "lotName": "380 West 2nd",
+    "address": {
+      "address1": "380 West 2nd St",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Y 1C8",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2675046,
+      "lng": -123.1108269
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.42/h"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Surface 24 Hours",
+      "value": "$190.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.0,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26805437407075,-123.11084424569823&heading=208.32283857748317&fov=90&pitch=-2.0975846112740157&sensor=false&signature=PV8Wd42m5SNKtdHUh8OOr152Kkw=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5206,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2321,
+    "lotName": "138 W 3rd",
+    "address": {
+      "address1": "138 W 3rd",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Y 1E9",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2681006,
+      "lng": -123.1080756
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "RSVD 24/7",
+      "value": "$220.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.03,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.268361969129764,-123.10767548656366&heading=160.45687249539807&fov=90&pitch=-8.743091758613446&sensor=false&signature=ZjzuGwSkT9Gn1uBD5NiBEH6Yn60=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 190,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1079,
+    "lotName": "BC Teacher's Federation",
+    "address": {
+      "address1": "550 West 6th Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 4P2",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2657358,
+      "lng": -123.1172381
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.00 per hr"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.07,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26538882804023,-123.11675419073325&heading=132.12931796720574&fov=90&pitch=-12.554301124609722&sensor=false&signature=wE9ZTdVg9vW9P-8jNBE2EIh0oZg=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5216,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2323,
+    "lotName": "149 West 4th Avenue",
+    "address": {
+      "address1": "149 W 4th Ave",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Y 1G4",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2676449,
+      "lng": -123.1078425
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "1hr $2.50, daily max (until 6PM) $10"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.08,
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5006,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 380,
+    "lotName": "425 W 6th Ave",
+    "address": {
+      "address1": "425 W 6th Ave",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Y 1L3",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      }
+    ],
+    "location": {
+      "lat": 49.26610646855844,
+      "lng": -123.11358092023774
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.25 per half hour"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking - Parkade Hours",
+      "value": "$120.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.09,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.266197988140995,-123.11365386854243&heading=206.07711972404275&fov=90&pitch=-6.250964487422834&sensor=false&signature=GdI9rWy9YtLzx71S9AAq_4kogo4=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 293,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1380,
+    "lotName": "The Waterfall (2nd and Fir)",
+    "address": {
+      "address1": "1540 West 2nd Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6J 1H2",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2695944275145,
+      "lng": -123.13956401897963
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.68 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Non Tenant 7AM - 10PM",
+      "value": "$240.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.11,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26967800869868,-123.13947688252551&heading=172.70410103111203&fov=90&pitch=-1.8477046045169203&sensor=false&signature=9rEi9LA1Co6EFy7QRmShmiGSHhY=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 384,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1693,
+    "lotName": "2220 - 2290 Cambie Street",
+    "address": {
+      "address1": "2290 Cambie Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 2T7",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2651191,
+      "lng": -123.1144026
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.30 per hour plus taxes"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Underground 7am-9pm",
+      "value": "$135.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.18,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2651,-123.114&heading=0&pitch=0&fov=90&sensor=false&signature=jfDJ0ksoZ89BYZDwMsw1-V3QoXQ=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 76,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 645,
+    "lotName": "Alexander Centre",
+    "address": {
+      "address1": "611 Alexander Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6A 1E1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2843883,
+      "lng": -123.0906105
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.75 per hr"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.21,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.28391847476859,-123.09126168885646&heading=322.2316551964446&fov=90&pitch=-4.0640317019806815&sensor=false&signature=d4pLwbgqAu68wnAAhytaPOWz3Ec=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4104,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 136,
+    "lotName": "828 West 8th Avenue",
+    "address": {
+      "address1": "828 West 8th Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1E2",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.26413422714112,
+      "lng": -123.12277315092621
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.50 per hr, mon-fri 7am-6pm"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.24,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26425712520694,-123.12263533243255&heading=195.0443517261721&fov=90&pitch=-0.6039341155760383&sensor=false&signature=rSeFFmnCHOdmJkzI3BWAZlDi1Gg=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5293,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2355,
+    "lotName": "620 West 8th",
+    "address": {
+      "address1": "620 West 8th Ave",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1C8",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2640092,
+      "lng": -123.1188339
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.50 per 30mins"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.25,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26420108619871,-123.11875920600333&heading=180.0957944144036&fov=90&pitch=-10.94111414028248&sensor=false&signature=8TKBcwdiRJExbLPHa6rTKva36bg=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 474,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1928,
+    "lotName": "525 West Broadway - Crossroads",
+    "address": {
+      "address1": "525 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z1E6",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.264124,
+      "lng": -123.116183
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.50 per hour"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking 6am-11pm P2ONLY",
+      "value": "$180.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.26,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.264168738765285,-123.11627507865799&heading=179.90390726966714&fov=90&pitch=-11.715321791338852&sensor=false&signature=FSPLLmXvrQEvPXRnOWZx-3pJONY=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 9,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 82,
+    "lotName": "Oak Dental Centre",
+    "address": {
+      "address1": "2425 Oak Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6H 3S7",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.26409541520622,
+      "lng": -123.1265727845863
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.25+tax Each Hour or Portion"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.27,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26389020644788,-123.12657205530988&heading=260.9564425710873&fov=90&pitch=0.4910479330903428&sensor=false&signature=uKqQ8BUM0qS2_PNbpHQUQfRoP0Y=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 182,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1039,
+    "lotName": "333 Terminal - Vantech Centre",
+    "address": {
+      "address1": "333 Terminal Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6A 2L7",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2721813,
+      "lng": -123.0958078
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.15 per hour"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Rnd/mezzanine/7am-6pm",
+      "value": "$150.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.27,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27222825456006,-123.09616657677317&heading=346.7589456167151&fov=90&pitch=-1.0341818754295957&sensor=false&signature=OcP-7wpuUfl3hvsJtJQwlCpH6xc=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 2892,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1784,
+    "lotName": "839 West Broadway",
+    "address": {
+      "address1": "839 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1J9",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.26364083064422,
+      "lng": -123.1229868636527
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.00 per 30 mins"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.29,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26383129057807,-123.1228028879308&heading=150.70915258080745&fov=90&pitch=2.335407483463726&sensor=false&signature=iyoTbLZJYhmHzeUJrBye5Rz8rvs=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 8,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 74,
+    "lotName": "601 West Broadway",
+    "address": {
+      "address1": "601 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 4C2",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 2,
+        "value": "On-site attendant",
+        "icon": "/Content/img/IMP/icon_attendant.png"
+      },
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      },
+      {
+        "id": 4,
+        "value": "Block Heater Plugin",
+        "icon": "/Content/img/IMP/icon_plug.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2634241,
+      "lng": -123.1179907
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.00 per 30 mins (weekday) and $3.25 per hour (weekend)"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Non Tenant Random-Parkade Hrs",
+      "value": "$185.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.32,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26375006628705,-123.11987471443705&heading=68.26123561616231&fov=90&pitch=-6.240660900737424&sensor=false&signature=2rY-iqMefyk8baK-CAREEH9YetA=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 114,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 787,
+    "lotName": "999 West Broadway",
+    "address": {
+      "address1": "999 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1K5",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2635752,
+      "lng": -123.1261338
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "daily",
+      "value": "$4.75/30 Mins till 6PM"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.32,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.264171557022266,-123.12656509987772&heading=105.33603317494865&fov=90&pitch=-0.624650739233104&sensor=false&signature=WhoSPmEHo2c0t0dXYdN2QOBLjL8=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 289,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1368,
+    "lotName": "555-575 West Broadway",
+    "address": {
+      "address1": "555-575 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1E6",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 4,
+        "value": "Block Heater Plugin",
+        "icon": "/Content/img/IMP/icon_plug.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2635098,
+      "lng": -123.117077
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.25 per 1/2 hour plus taxes"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.32,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26366071433752,-123.11753837763094&heading=287.36664553098205&fov=90&pitch=-6.453607066037748&sensor=false&signature=24854kIyFFvL54tILYbO-QyX4N4=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 12,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 95,
+    "lotName": "665 West. Broadway",
+    "address": {
+      "address1": "665 West. Broadway",
+      "address2": "",
+      "city": "VANCOUVER",
+      "provState": "BC",
+      "postalCode": "V5Z 1G7",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2633317,
+      "lng": -123.1187057
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.50 per hr"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.33,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26381377929932,-123.11983776235603&heading=82.6973082943775&fov=90&pitch=-19.693802676278338&sensor=false&signature=SV4NkjzxbgdyJSji81-NtxEH8-w=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 70,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 623,
+    "lotName": "1001 West Broadway",
+    "address": {
+      "address1": "1001 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6H 4B1",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2635104,
+      "lng": -123.1269134
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.50 per hr + taxes"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Reserved - 6am to 7pm",
+      "value": "$215.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.34,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2635,-123.127&heading=0&pitch=0&fov=90&sensor=false&signature=-Fz0mh7vIl2KZiQ5Vb9Wnbuu5fY=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 82,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 663,
+    "lotName": "950 West Broadway",
+    "address": {
+      "address1": "950 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1K7",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2633338,
+      "lng": -123.1255837
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.25 per 1/2 hour"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking",
+      "value": "$200.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.34,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.263792841429094,-123.12657776642448&heading=55.372269147975615&fov=90&pitch=-17.224897256443057&sensor=false&signature=KOrmqAob9-mKXiNV6Irt7AL2554=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 202,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1111,
+    "lotName": "369 Terminal - Vantech Centre",
+    "address": {
+      "address1": "369 Terminal Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6A 4C1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2720055,
+      "lng": -123.0946586
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.00 per hour"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.35,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27202302968305,-123.09494275096421&heading=323.7484008251207&fov=90&pitch=-4.460213464328973&sensor=false&signature=ut2w3BRgEv4wnuUVwHWvdLwGrcY=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 2945,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1768,
+    "lotName": "550 West Broadway",
+    "address": {
+      "address1": "550 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1E9",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2632414,
+      "lng": -123.1166942
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$6.00 per hour"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking - Stalls 67-106",
+      "value": "$210.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.35,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.262766,-123.11662999999999&heading=17.522549192915164&fov=90&pitch=-13.662398989522515&sensor=false&signature=mVpn6FRgZ5ZcJIn_m7Vy_FKx4ho=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 276,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1344,
+    "lotName": "Fairmont Medical Building",
+    "address": {
+      "address1": "750 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1H1",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      },
+      {
+        "id": 2,
+        "value": "On-site attendant",
+        "icon": "/Content/img/IMP/icon_attendant.png"
+      },
+      {
+        "id": 4,
+        "value": "Block Heater Plugin",
+        "icon": "/Content/img/IMP/icon_plug.png"
+      }
+    ],
+    "location": {
+      "lat": 49.262981,
+      "lng": -123.121687
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.75 per 30 minutes"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.36,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.263,-123.122&heading=0&pitch=0&fov=90&sensor=false&signature=1DXN7oiw4obe7LstmG0anEj7TdM=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 116,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 798,
+    "lotName": "Willow Professional Medical",
+    "address": {
+      "address1": "2525 Willow Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 3N8",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2628553,
+      "lng": -123.1218648
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.75 per 30 mins"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Public Random Parking",
+      "value": "$260.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.38,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2629,-123.122&heading=0&pitch=0&fov=90&sensor=false&signature=a8-czo6AGhnD71_af4RCO_EKN-4=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4228,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 194,
+    "lotName": "VGH Eye Care Centre",
+    "address": {
+      "address1": "2550 Willow Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 3N9",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2627120659285,
+      "lng": -123.12128988650854
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.00 per 30 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.39,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26281896807166,-123.12152121803558&heading=133.79411416018215&fov=90&pitch=-4.760867249937448&sensor=false&signature=ZPNaA3o12SHae_fHDV3sTHTRkVc=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4800,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 339,
+    "lotName": "510 Broadway",
+    "address": {
+      "address1": "510 Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1E9",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2630615,
+      "lng": -123.115578
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random 6am to 12 midnight",
+      "value": "$225.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.39,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26282366612971,-123.1149372158679&heading=281.82186546787943&fov=90&pitch=2.134617448003965&sensor=false&signature=5Cx9eMmob5yNbKlS8_NWF5mhLxA=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4227,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 193,
+    "lotName": "VGH Skin Care Centre",
+    "address": {
+      "address1": "835 West 10th Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 4E8",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.262544399764195,
+      "lng": -123.12295036812289
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.00 per 30 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.41,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26238615244916,-123.12299778187216&heading=18.287964953314205&fov=90&pitch=-6.788808931191028&sensor=false&signature=EDkwZ0MhX0kLQC9iipGkWb5ThV8=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5294,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2351,
+    "lotName": "M4 Building",
+    "address": {
+      "address1": "108 E 5th Ave",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5T 1J6",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2661767,
+      "lng": -123.1021771
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.05 per 30mins"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random- Non Tenant",
+      "value": "$175.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.43,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26652182831467,-123.10286319735216&heading=137.67393392017942&fov=90&pitch=17.42858093927356&sensor=false&signature=EhxSrA-oIKX3wzuEvQiYNbBEy-0=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 485,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1941,
+    "lotName": "1367 West Broadway",
+    "address": {
+      "address1": "1367 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6H 4A7",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.264353,
+      "lng": -123.135366
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.50 per 1 hr, $5.00 for 2 hrs, $7.50 for 3 hrs"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Tenant Random Parking 24/7",
+      "value": "$152.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.44,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.264473305914436,-123.13534301294965&heading=13.554827850160734&fov=90&pitch=-12.867894774204132&sensor=false&signature=bNfnB-IbJOmX6rlIfQT-QgqVWt4=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4226,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 191,
+    "lotName": "VGH Emergency",
+    "address": {
+      "address1": "899 West 12th Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1L7",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.262358275085965,
+      "lng": -123.12505398863829
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.00 per 30 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.45,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26187162639156,-123.12540293762218&heading=214.839516509523&fov=90&pitch=-11.04559764661893&sensor=false&signature=Zwsa07Rv3tomI9HJwL52yi-ayMY=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5330,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2361,
+    "lotName": "Henry Hudson Elementary School",
+    "address": {
+      "address1": "1946 York Ave",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6J 0H8",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2716216,
+      "lng": -123.148957
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.75 per hr"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.46,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.271179020177144,-123.14999759891337&heading=95.12321744392511&fov=90&pitch=-16.365868427576814&sensor=false&signature=aVbuT1Q1sSmdNwymIk9qV6adrWg=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 300,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1392,
+    "lotName": "Terraces on 7th",
+    "address": {
+      "address1": "1530 - 1538 West 7th Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6J 1S3",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2653466,
+      "lng": -123.1389733
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.00 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Reserved 24 Hours Alley",
+      "value": "$140.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.47,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2653,-123.139&heading=0&pitch=0&fov=90&sensor=false&signature=7eBPYZCGBldJioEGqy0ADax7uDk=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4225,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 185,
+    "lotName": "BC Cancer Agency",
+    "address": {
+      "address1": "600 West 10th Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 4E6",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 2,
+        "value": "On-site attendant",
+        "icon": "/Content/img/IMP/icon_attendant.png"
+      }
+    ],
+    "location": {
+      "lat": 49.26200139670253,
+      "lng": -123.11782976732053
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.50 per hour"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.48,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26205896353991,-123.11756408797874&heading=241.440142628858&fov=90&pitch=-0.4426510697246613&sensor=false&signature=scxhD6Ik5Fvyu9juXlW1ztcQcPc=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5281,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2334,
+    "lotName": "1785 W 4th Avenue",
+    "address": {
+      "address1": "1785 West 4th Ave",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6J 1M2",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2681365,
+      "lng": -123.1452322
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$5.42/Hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Rdn Non-tenant",
+      "value": "$185.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.5,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26760425516726,-123.14557264616563&heading=93.06295346205098&fov=90&pitch=-9.173345514749641&sensor=false&signature=N-yLwHQp8ncTpmpeeIIQPJGX-Mc=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 129,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 857,
+    "lotName": "1401 West Broadway",
+    "address": {
+      "address1": "1401 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6H 1H6",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.263860224407175,
+      "lng": -123.13647460185196
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.75 per hr"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.52,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26403942980814,-123.13653964378972&heading=-197.03026463291584&fov=90&pitch=-15.325104951332591&sensor=false&signature=anQtw9S4DmZkqzI6DmfaGNDzAyU=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4229,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 184,
+    "lotName": "Diamond Health Care Centre",
+    "address": {
+      "address1": "2775 Laurel Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1M9",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.26167161677885,
+      "lng": -123.12568502632024
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.00 per 30 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.53,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26190720072092,-123.12539479277712&heading=221.3335770630397&fov=90&pitch=-0.6393481730020909&sensor=false&signature=-ChhByrTNM-ziYJBDYpBYnRWnYo=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4703,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 316,
+    "lotName": "2140 Main Street",
+    "address": {
+      "address1": "2140 Main St.",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5T 3C5",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.265857,
+      "lng": -123.1005604
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Special Random 8am \u2013 5pm",
+      "value": "$115.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.53,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.266182478271745,-123.1000432482119&heading=227.33870926871958&fov=90&pitch=5.309952030141744&sensor=false&signature=g6M1wBbPzFQ_gx7zs3EwcsJlNcI=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4008,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 112,
+    "lotName": "1587 W 8th Avenue",
+    "address": {
+      "address1": "1587 W 8th Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6J 1T5",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.26464486781894,
+      "lng": -123.14056514722137
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.50 per hour, $5 for 2 hours, $7.50 for 3 Hours"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Non-tenant Random 24 Hours",
+      "value": "$120.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.59,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26454965711202,-123.14052754262269&heading=327.2390606631818&fov=90&pitch=-0.9183592016301105&sensor=false&signature=FYEPBXDm8Tk04lRVdBjwePPe6aM=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4221,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 187,
+    "lotName": "VGH Courtyard",
+    "address": {
+      "address1": "899 West 12th Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1L7",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2606708608529,
+      "lng": -123.12212501639408
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.00 per 30 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.62,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26052276216171,-123.12207101442152&heading=336.7114218746414&fov=90&pitch=-1.5590658832789757&sensor=false&signature=ailXqjaBbaV3VK_bVRF3tWu09zE=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4222,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 188,
+    "lotName": "VGH Jim Pattison PavilionLower",
+    "address": {
+      "address1": "899 West 12th Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1M9",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.26062184795896,
+      "lng": -123.12261854285276
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.00 per 30 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.63,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26060393610633,-123.12260808124392&heading=330.4413771395864&fov=90&pitch=-1.0260869391834433&sensor=false&signature=iRwrUXDdyudTLO978bj36Kd7aOw=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4223,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 189,
+    "lotName": "VGH Jim Pattison PavilionUpper",
+    "address": {
+      "address1": "899 West 12th Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1L7",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.26062884980388,
+      "lng": -123.1226078140167
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.75 per 30 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.63,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26064615458108,-123.1227050553282&heading=335.84069550048883&fov=90&pitch=-3.9140987172047517&sensor=false&signature=CA2neDq2Fzj2vpIHWAhaH0qZMoc=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 104,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 734,
+    "lotName": "1595 West Broadway",
+    "address": {
+      "address1": "1595 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6J 1W6",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2638476,
+      "lng": -123.140607
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.00 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random 8:30am - 5:30pm M-F",
+      "value": "$135.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.67,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2638,-123.141&heading=0&pitch=0&fov=90&sensor=false&signature=HodghxWE3kyVLZkjPto-kKpqxXo=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5119,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2300,
+    "lotName": "Earls Fir Street",
+    "address": {
+      "address1": "1601 W Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6J 1W9",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2639877,
+      "lng": -123.1414752
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$8.50 per hour"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.69,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26368655436748,-123.14111206569508&heading=316.7880826140322&fov=90&pitch=0.940378439748514&sensor=false&signature=1XTwMF5O94fpXCDAz8ZfSO0-9dY=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4224,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 186,
+    "lotName": "VGH 12th Avenue Parkade",
+    "address": {
+      "address1": "885 West 12th Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 1L7",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 2,
+        "value": "On-site attendant",
+        "icon": "/Content/img/IMP/icon_attendant.png"
+      },
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      }
+    ],
+    "location": {
+      "lat": 49.25995286946785,
+      "lng": -123.12397572764746
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.00 per 30 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.71,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.25982746774162,-123.12436625168658&heading=56.5590167033509&fov=90&pitch=4.130502377224545&sensor=false&signature=Z7XDDRh6ZkfxeKzOrqhfOdYRKLA=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 3193,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 3195,
+    "lotName": "1550 West 10th Ave.",
+    "address": {
+      "address1": "1550 West 10th Ave.",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6J 1Z9",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2626279,
+      "lng": -123.1391062
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2 per half hour"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random 24/7",
+      "value": "$110.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.73,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26219959804232,-123.14015025690757&heading=322.626518292028&fov=90&pitch=-9.752596491187816&sensor=false&signature=oAucPaCZoYBiC4E9i_r1IGAhunk=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5305,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2336,
+    "lotName": "Vancouver School Board",
+    "address": {
+      "address1": "1580 W Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6J 5K8",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2632273,
+      "lng": -123.1405013
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.00 per hour (5am-12am)"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.73,
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 3232,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2214,
+    "lotName": "Granville and 10th",
+    "address": {
+      "address1": "1540 West 10th Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6J 1Z9",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2624213,
+      "lng": -123.1396127
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "Daily: $5.00 per hour ($2.5 half hour), Evening rate: $6.00 per hour"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.77,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.262644,-123.13938000000001&heading=227.9792936802975&fov=90&pitch=-6.4769516728624685&sensor=false&signature=N_1x_cOGBSC-QbRH725nwItKNB8=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 170,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1004,
+    "lotName": "125 E. 10th Ave - Surface lot",
+    "address": {
+      "address1": "125 E 10TH AVE",
+      "address2": "",
+      "city": "VANCOUVER",
+      "provState": "BC",
+      "postalCode": "V5T 1Z3",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2623145,
+      "lng": -123.1023276
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.00 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Reserved Parking",
+      "value": "$190.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.79,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.2624907042673,-123.10211030897283&heading=114.72992619301847&fov=90&pitch=-7.2372712061660565&sensor=false&signature=Ir14E62xwONHv6kbfzN0sEfojt0=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 3127,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1792,
+    "lotName": "2230 Cornwall Street",
+    "address": {
+      "address1": "2230 Cornwall Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6K 1B5",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2725742,
+      "lng": -123.1557948
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.00 per 30 minutes"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.83,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.27215845329534,-123.15588797965897&heading=320.98166974923384&fov=90&pitch=-13.288652977115404&sensor=false&signature=BczrGeUYL7XZZa4kSU3qQgct-_M=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 297,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1386,
+    "lotName": "Prospect Centre",
+    "address": {
+      "address1": "1788 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6J 1Y1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.263715,
+      "lng": -123.1455149
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.75 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "RND P2 Stall 47-53/64-65/70-73",
+      "value": "$120.00"
+    },
+    "hasPromotions": false,
+    "distance": 2.89,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.263210397294245,-123.14514093582615&heading=0.9702422668128747&fov=90&pitch=-15.91387412510403&sensor=false&signature=WOfbaw8rZgeTkWfcVOxOwEeAtVk=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5308,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2340,
+    "lotName": "L'Ecole Bilingue Elementary Sc",
+    "address": {
+      "address1": "1166 W 14th Ave",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6H 1P6",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2583812,
+      "lng": -123.1307704
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$1.50 per hour"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 2.96,
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 349,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1616,
+    "lotName": "2996 Granville",
+    "address": {
+      "address1": "2996 Granville Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6H 3J7",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2590017,
+      "lng": -123.1385335
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.75 +taxes per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Non reserved",
+      "value": "$110.00"
+    },
+    "hasPromotions": false,
+    "distance": 3.08,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.25917142938458,-123.13803452148541&heading=207.18122758299538&fov=90&pitch=-17.40594145069251&sensor=false&signature=IPIEzsW4TcqNNmomUJNy7uk5SqM=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 3090,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1879,
+    "lotName": "3050 Shaugnessy Mansions",
+    "address": {
+      "address1": "3050 Granville Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6H 3J8",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2584033,
+      "lng": -123.1384992
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.50 first hour, $8.50 - 2h"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking",
+      "value": "$125.00"
+    },
+    "hasPromotions": false,
+    "distance": 3.14,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.258322,-123.13804299999998&heading=-35.29913691363058&fov=90&pitch=3.937352793467389&sensor=false&signature=_Pt1bz_hSyr-Tp0rri-gclWi7G8=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4111,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 155,
+    "lotName": "4th and Vine",
+    "address": {
+      "address1": "2211 W 4th Avenue",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6K 1N9",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.26854002135508,
+      "lng": -123.15730341614687
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Parking",
+      "value": "$90.00"
+    },
+    "hasPromotions": false,
+    "distance": 3.15,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26857643772703,-123.15748875948157&heading=92.35674285060557&fov=90&pitch=1.268923445663745&sensor=false&signature=FolmiqXPu3lemTeDIpSYBp-jorM=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 27,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 254,
+    "lotName": "Hycroft Medical Centre",
+    "address": {
+      "address1": "3195 Granville Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6H 3K2",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.25742498340892,
+      "lng": -123.13950510132756
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.25 Each Half Hour or Portion"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random 7am-7pm",
+      "value": "$135.00"
+    },
+    "hasPromotions": false,
+    "distance": 3.27,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.25728495167783,-123.1395167879765&heading=13.533324554130596&fov=90&pitch=-15.638238348624611&sensor=false&signature=Gk2mAhkeLOYug0BA55YdIN3Qoao=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 2229,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1778,
+    "lotName": "Pinnacle Living on Broadway",
+    "address": {
+      "address1": "2080 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6J 1Z4",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2636737,
+      "lng": -123.1533018
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2 per hour"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 3.27,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26339601828677,-123.15055496921903&heading=215.13544573120544&fov=90&pitch=-13.235443598083336&sensor=false&signature=ySySZpwzQ-CjF6B3dMHSn1mcSmE=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5284,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2352,
+    "lotName": "2145 Broadway",
+    "address": {
+      "address1": "2145 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6K 4L3",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.263892,
+      "lng": -123.1540216
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.70"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 3.29,
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 113,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 786,
+    "lotName": "Regent Medical",
+    "address": {
+      "address1": "2184 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6K 2E1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.263689,
+      "lng": -123.1547835
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.50/Hr 24/7"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 3.35,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26348645643238,-123.15535319964494&heading=94.17506358513702&fov=90&pitch=3.21196266427593&sensor=false&signature=foj8V3KUR4VxM_5BwCqjYHiEPac=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4244,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 197,
+    "lotName": "Mount St. Joseph Hospital",
+    "address": {
+      "address1": "3080 Prince Edward Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5T 3N4",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.25841602464406,
+      "lng": -123.09615552394223
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$1.75 per 30 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 3.39,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.25845386726187,-123.09633384586652&heading=123.11900515227177&fov=90&pitch=-4.320847797589906&sensor=false&signature=TmenBk5FfQFR0ixKOsOF3aFlGgY=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 453,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1895,
+    "lotName": "The Vine",
+    "address": {
+      "address1": "2230 West Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6K 0B1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2637117,
+      "lng": -123.1562969
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "2 hour free only"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 3.43,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26337722520058,-123.15571794448742&heading=319.8043811703918&fov=90&pitch=13.366024490244271&sensor=false&signature=T_-hIpDqiyrDHWvOGOIzwuf7frc=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 2963,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1752,
+    "lotName": "Harbourside Drive Overflow",
+    "address": {
+      "address1": "925 Harbourside Drive",
+      "address2": "",
+      "city": "North Vancouver",
+      "provState": "BC",
+      "postalCode": "V7P 3S1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.314363,
+      "lng": -123.0995722
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "1st 4hrs free, $3.50 per hour"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "925 Harbourside NonTen M-F 6-6",
+      "value": "$120.00"
+    },
+    "hasPromotions": false,
+    "distance": 3.7,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.3143410465696,-123.09922747288266&heading=259.0489940866936&fov=90&pitch=-8.908904447953404&sensor=false&signature=CFToHTN7-go75wIXY31iJWFgjto=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 130,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 865,
+    "lotName": "VCC - King Edward Campus",
+    "address": {
+      "address1": "1155 East Broadway",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5T 4V5",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2630772,
+      "lng": -123.0803699
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "daily",
+      "value": "$4.75 - 4 hours & $7.50 (7am- 10pm)"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 3.78,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.26430516543369,-123.07971696828086&heading=181.58445065292187&fov=90&pitch=-10.620590539564901&sensor=false&signature=syMrfy8SuNdpQYcJXaebIthTOlk=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 75,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 644,
+    "lotName": "170 Chadwick Court",
+    "address": {
+      "address1": "170 CHADWICK COURT",
+      "address2": "",
+      "city": "NORTH VANCOUVER",
+      "provState": "BC",
+      "postalCode": "V7M 3K2",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.3107877,
+      "lng": -123.0834597
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.25 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Motorcycle 24/7",
+      "value": "$88.00"
+    },
+    "promotions": [
+      "Go Green & Save!"
+    ],
+    "hasPromotions": true,
+    "distance": 4.03,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.31153165555925,-123.0828620159958&heading=228.6992131490532&fov=90&pitch=-10.264642213597256&sensor=false&signature=_cJz6t3FybtbGXk4e1QaqV3gy9E=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4231,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 213,
+    "lotName": "GF Strong",
+    "address": {
+      "address1": "4255 Laurel Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 2G9",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.24787315172574,
+      "lng": -123.12529699629516
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$1.50 per 30 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 4.05,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.24810896238883,-123.12502827734448&heading=211.2357459369962&fov=90&pitch=4.936360392660717&sensor=false&signature=7NFATX03y5xcNS6679_OdXI-LWU=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5078,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 391,
+    "lotName": "221 West Esplanade",
+    "address": {
+      "address1": "221 West Esplanade",
+      "address2": "",
+      "city": "North Vancouver",
+      "provState": "BC",
+      "postalCode": "V7L 1A5",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.312217409752925,
+      "lng": -123.08344772327882
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random 8am-5pm",
+      "value": "$175.00"
+    },
+    "hasPromotions": false,
+    "distance": 4.15,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.31160554386437,-123.08337624232767&heading=165.4674694883097&fov=90&pitch=-11.968010695176574&sensor=false&signature=aIMia8js4wwN6fwdQRhUN4vE2qM=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 257,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1269,
+    "lotName": "ICBC Parkade",
+    "address": {
+      "address1": "151 WEST ESPLANADE",
+      "address2": "",
+      "city": "NORTH VANCOUVER",
+      "provState": "BC",
+      "postalCode": "V7M 3H9",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      },
+      {
+        "id": 4,
+        "value": "Block Heater Plugin",
+        "icon": "/Content/img/IMP/icon_plug.png"
+      }
+    ],
+    "location": {
+      "lat": 49.311391,
+      "lng": -123.08124199999997
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.90 for 1 hour $5.80 for 2 hours"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Public Monthly Parking",
+      "value": "$92.17"
+    },
+    "hasPromotions": false,
+    "distance": 4.19,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.31114955526783,-123.08136427141301&heading=357.7273564061166&fov=90&pitch=-2.2077188059743804&sensor=false&signature=JgQhqHhnbL9wBbXq_PHtIl9Qx0o=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 260,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 1275,
+    "lotName": "132 West Esplanade",
+    "address": {
+      "address1": "132 Esplanade West",
+      "address2": "",
+      "city": "North Vancouver",
+      "provState": "BC",
+      "postalCode": "V7M 1A2",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.3117401,
+      "lng": -123.0804583
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.25+tax Each Hour or Portion"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 4.25,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.31168025341798,-123.08109505769983&heading=30.74273328456752&fov=90&pitch=-4.3310620971396645&sensor=false&signature=jItd5_kNV6DH964XY2KJDlBH1_s=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5321,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2359,
+    "lotName": "Big Way Hot Pot",
+    "address": {
+      "address1": "116 Esplanade",
+      "address2": "",
+      "city": "North Vancouver",
+      "provState": "BC",
+      "postalCode": "V7M 3M8",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.3117703,
+      "lng": -123.0804641
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.00 per hour"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 4.26,
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4014,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 99,
+    "lotName": "123 West 1st Street",
+    "address": {
+      "address1": "123 West 1st Street",
+      "address2": "",
+      "city": "North Vancouver",
+      "provState": "BC",
+      "postalCode": "V6E 3V7",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.31208619999999,
+      "lng": -123.07985272883604
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.50 per hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random M-F 7am-10pm",
+      "value": "$115.00"
+    },
+    "hasPromotions": false,
+    "distance": 4.31,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.31209230536142,-123.07939425005694&heading=218.78469331588548&fov=90&pitch=-5.933168618311612&sensor=false&signature=QTd_HC6iLTaJmZ-jEca8wVDgs3o=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 3605,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2236,
+    "lotName": "Wallace & McDowell",
+    "address": {
+      "address1": "101-149 Lonsdale Avenue",
+      "address2": "",
+      "city": "North Vancouver",
+      "provState": "BC",
+      "postalCode": "V7M 2E7",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.3126312,
+      "lng": -123.0781599
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "Mon-Fri, 1h: $3.75"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 4.44,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.31256023865536,-123.07894468774869&heading=84.57845166841216&fov=90&pitch=-7.091481495258279&sensor=false&signature=4KUqWpL1Vve9STBFFJWBfBGBRLw=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4230,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 209,
+    "lotName": "Children and Women's Hospital",
+    "address": {
+      "address1": "4500 Oak Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6H 3V4",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      }
+    ],
+    "location": {
+      "lat": 49.24430875845291,
+      "lng": -123.12500159154098
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$1.75 per 30 min"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 4.45,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.24365525786797,-123.12611828932198&heading=85.77030820141186&fov=90&pitch=-18.002624878703443&sensor=false&signature=rxCmiDeszE9urNRZjFRjpLUkW_k=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4801,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 351,
+    "lotName": "ARBUTUS VILLAGE",
+    "address": {
+      "address1": "4188 & 4288 Yew Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6J 4R1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2487617,
+      "lng": -123.1545401
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "RESIDENTIAL RANDOM",
+      "value": "$150.00"
+    },
+    "hasPromotions": false,
+    "distance": 4.63,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.24901438094664,-123.1547255157135&heading=115.92782577358649&fov=90&pitch=-2.4876129083616405&sensor=false&signature=kFfwbKnKWrLJXjC-YEUPJSc8z0M=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 4246,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 211,
+    "lotName": "Honoria Conway - PHC Mixed Use",
+    "address": {
+      "address1": "4875 Heather Street",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 2K3",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.242278052206935,
+      "lng": -123.12087523306559
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$1.75 per 30 mins"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 4.67,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.24226312071949,-123.1207082236321&heading=263.7794772275996&fov=90&pitch=1.5488101674120713&sensor=false&signature=zpe99AZr-pWP3z1XsS3QZL_-3Os=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 99,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 712,
+    "lotName": "100 Park Royal",
+    "address": {
+      "address1": "350 Taylor Way",
+      "address2": "",
+      "city": "West Vancouver",
+      "provState": "BC",
+      "postalCode": "V7T 2Y2",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.32534253499908,
+      "lng": -123.13411590846056
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.18 per 30 min"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random Mall",
+      "value": "$125.00"
+    },
+    "hasPromotions": false,
+    "distance": 4.68,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.32524909999999,-123.13482990702488&heading=93.55295569779454&fov=90&pitch=0.6146545809613242&sensor=false&signature=Ucq_-lROEZFgAPz3U6ifORBXRZE=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5331,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2362,
+    "lotName": "Eric Hamber Secondary School",
+    "address": {
+      "address1": "960 W 33rd Ave",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5Z 0L2",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 3,
+        "value": "EV Charger",
+        "icon": "/Content/img/IMP/icon_pump.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2409206,
+      "lng": -123.1245965
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$3.50 per hr"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 4.82,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.24045151824329,-123.12368861154454&heading=274.2468275575977&fov=90&pitch=-1.8128533255713961&sensor=false&signature=zCd9mdPtDx4wAQkhAVXh-bCXvFI=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5002,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 89,
+    "lotName": "Gateway Residences",
+    "address": {
+      "address1": "707-723 Main Street",
+      "address2": "",
+      "city": "West Vancouver",
+      "provState": "BC",
+      "postalCode": "V7T 2W5",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.32656604572942,
+      "lng": -123.1359768224762
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": false,
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random - Residential",
+      "value": "$150.00"
+    },
+    "hasPromotions": false,
+    "distance": 4.84,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.326355233683124,-123.13651515367657&heading=10.026391155777013&fov=90&pitch=-1.640892142376714&sensor=false&signature=mA_skFlqfwIw-K8cZib-v9Br-io=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5243,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2331,
+    "lotName": "Ambleside Park",
+    "address": {
+      "address1": "1150 Marine Dr",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V7T 2Z1",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.3243443,
+      "lng": -123.1476962
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$1.85 per hr plus applicable taxes and transaction fee"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 4.87,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.324148930845745,-123.14872541549934&heading=62.58874947636287&fov=90&pitch=-3.1844269303766737&sensor=false&signature=jfjoboHDvVfmCy5UMUj3OXS9Ujk=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5316,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2348,
+    "lotName": "General Brock Elementary Schoo",
+    "address": {
+      "address1": "4860 Main St",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V5V 3R8",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.2413594,
+      "lng": -123.1010589
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.00 Hourly Rate 5pm-7am Weekday and all day weekends/holidays"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 4.98,
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 26,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 248,
+    "lotName": "Lonsdale Place",
+    "address": {
+      "address1": "1200 LONSDALE AVE.",
+      "address2": "",
+      "city": "NORTH VANCOUVER",
+      "provState": "BC",
+      "postalCode": "V7M 3H6",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 1,
+        "value": "Parker Pete",
+        "icon": "/Content/img/IMP/icon_parkerpete.png"
+      }
+    ],
+    "location": {
+      "lat": 49.3192559,
+      "lng": -123.0722689
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$4.40 -1hr, $8.80 -2hr,  $13.21-3hr, $17.61 -4hr"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Tenant - Random Parking P2",
+      "value": "$150.00"
+    },
+    "hasPromotions": false,
+    "distance": 5.27,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.31892928238843,-123.0719866239848&heading=359.8396224730702&fov=90&pitch=-1.2244006878768943&sensor=false&signature=Drc2IxsUrIb85Ikipwx7mip-yU8=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5037,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 386,
+    "lotName": "1650 Lonsdale Ave",
+    "address": {
+      "address1": "1650 Lonsdale Ave",
+      "address2": "",
+      "city": "North Vancouver",
+      "provState": "BC",
+      "postalCode": "V7M 2J3",
+      "country": "Canada"
+    },
+    "features": [],
+    "location": {
+      "lat": 49.3238848,
+      "lng": -123.071734
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "45 mins free then $1.10 per hour and $2.10 per 2 hour"
+    },
+    "hasMonthlyRates": true,
+    "lowestMonthlyRate": {
+      "label": "Random",
+      "value": "$200.00"
+    },
+    "hasPromotions": false,
+    "distance": 5.69,
+    "streetViewUrl": "https://maps.googleapis.com/maps/api/streetview?client=gme-imperialparkingcanada&size=269x130&location=49.32412743468088,-123.07136476255903&heading=177.77540470394646&fov=90&pitch=-2.635096149942811&sensor=false&signature=qi84MNQnFfAn26db-OPoOeCPA1w=",
+    "distanceUnits": "km"
+  },
+  {
+    "lotId": 5312,
+    "branchNumber": 1,
+    "branchName": "Vancouver",
+    "lotNumber": 2344,
+    "lotName": "Point Grey Secondary School",
+    "address": {
+      "address1": "5350 East Blvd",
+      "address2": "",
+      "city": "Vancouver",
+      "provState": "BC",
+      "postalCode": "V6M 3V2",
+      "country": "Canada"
+    },
+    "features": [
+      {
+        "id": 6,
+        "value": "Valet Parking",
+        "icon": "/Content/img/IMP/icon_valet.png"
+      }
+    ],
+    "location": {
+      "lat": 49.2372946,
+      "lng": -123.1529188
+    },
+    "hasLocation": true,
+    "hasOutline": false,
+    "hasTransientRates": true,
+    "lowestTransientRate": {
+      "label": "hourly",
+      "value": "$2.00 Hourly Rate 5pm-7am Weekday and all day weekends/holidays"
+    },
+    "hasMonthlyRates": false,
+    "hasPromotions": false,
+    "distance": 5.71,
+    "distanceUnits": "km"
+  }
+]

@@ -1,0 +1,1 @@
+https://lots.impark.com/api/lots/IMP/en?latLoc=49.2827291&lngLoc=-123.1207375&latMin=49.27334993896165&lngMin=-123.1409291694641&latMax=49.29210647746489&lngMax=-123.10054583053588&csr=0&branchName=
